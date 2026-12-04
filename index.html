@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ماجراجویی نشانه (تـ ت) و توت‌فرنگی ترکیب‌ها | دبستان پسرانه برکت</title>
+    <!-- فونت استاندارد و خوانای فارسی وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- تیلویند برای طراحی واکنش‌گرا در تخته هوشمند، تبلت و گوشی -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: linear-gradient(145deg, #ffe4e6 0%, #fef9c3 48%, #dcfce7 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* فاصله خط استاندارد برای نمایش واضح حرکت فتحه (ـَ) و حروف فارسی */
+        .fa-text {
+            line-height: 1.9;
+            font-feature-settings: "kern" 1, "liga" 1;
+        }
+
+        /* دکمه‌های سه‌بعدی شاد و کودکانه */
+        .btn-3d {
+            transition: all 0.14s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 5px 0 rgba(0, 0, 0, 0.16), 0 8px 14px rgba(0, 0, 0, 0.08);
+        }
+        .btn-3d:active:not(:disabled) {
+            transform: translateY(3px);
+            box-shadow: 0 2px 0 rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        /* بدنه جدول توت‌فرنگی ایستگاه اول */
+        .strawberry-body {
+            background: linear-gradient(180deg, #fecdd3 0%, #fda4af 60%, #fb7185 100%);
+            border: 5px solid #e11d48;
+            border-radius: 2.5rem 2.5rem 6.5rem 6.5rem;
+            box-shadow: 0 14px 28px rgba(225, 29, 72, 0.22), inset 0 4px 12px rgba(255, 255, 255, 0.7);
+        }
+
+        /* انیمیشن شناور برای بادکنک‌ها */
+        @keyframes balloonFloat {
+            0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+            50% { transform: translateY(-9px) rotate(1.5deg); }
+        }
+        .balloon-shape {
+            border-radius: 50% 50% 50% 50% / 44% 44% 56% 56%;
+            animation: balloonFloat 3.2s ease-in-out infinite;
+        }
+        .balloon-shape:nth-child(even) {
+            animation-delay: 0.8s;
+        }
+
+        /* انیمیشن پرواز بادکنک پس از حل */
+        @keyframes flyUp {
+            0% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-18px) scale(1.08); }
+            100% { transform: translateY(-6px) scale(1); }
+        }
+        .animate-fly {
+            animation: flyUp 0.6s ease-out;
+        }
+
+        /* انیمیشن جهش تشویق و لرزش خطا */
+        @keyframes popJump {
+            0% { transform: scale(0.75); }
+            55% { transform: scale(1.12); }
+            100% { transform: scale(1); }
+        }
+        .animate-pop {
+            animation: popJump 0.38s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes shakeGentle {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-7px); }
+            75% { transform: translateX(7px); }
+        }
+        .animate-shake {
+            animation: shakeGentle 0.4s ease-in-out;
+        }
+
+        /* کاغذ رنگی جشن کارنامه پایانی */
+        .confetti {
+            position: fixed;
+            width: 11px;
+            height: 11px;
+            top: -15px;
+            z-index: 60;
+            pointer-events: none;
+            animation: confettiDrop linear forwards;
+        }
+        @keyframes confettiDrop {
+            to { transform: translateY(105vh) rotate(720deg); }
+        }
+    </style>
+</head>
+<body class="flex flex-col justify-between p-2 sm:p-4 md:p-5 text-slate-800">
+
+    <!-- ================= سربرگ و شناسنامه مدرسه و آموزگار ================= -->
+    <header class="w-full max-w-6xl mx-auto bg-white/95 backdrop-blur-md rounded-3xl shadow-lg border-b-4 border-rose-500 px-4 py-3 sm:px-6 sm:py-4 mb-4">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-3">
+            <!-- عنوان بازی و مشخصات کلاس -->
+            <div class="flex items-center gap-3 text-center lg:text-right">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-rose-500 to-red-600 flex items-center justify-center text-white text-2xl sm:text-3xl shadow-md shrink-0">
+                    🍓
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-2xl md:text-3xl font-black text-rose-700 tracking-tight">
+                        ماجراجویی نشانه «تـ ت» و توت‌فرنگی ترکیب‌ها
+                    </h1>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 mt-1 text-xs sm:text-sm font-bold">
+                        <span class="bg-rose-100 text-rose-900 px-3 py-0.5 rounded-full border border-rose-300">
+                            🏫 دبستان پسرانه برکت — پایه اول — آموزگار خانم یحیائی
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- پنل امتیاز، ایستگاه و کنترل صدا -->
+            <div class="flex items-center gap-2 sm:gap-3 bg-slate-50 px-3 py-2 rounded-2xl border-2 border-slate-200">
+                <div class="flex items-center gap-1.5 bg-amber-100 px-3 py-1 rounded-xl border border-amber-300">
+                    <span class="text-lg sm:text-xl">⭐</span>
+                    <span class="text-xs sm:text-sm font-bold text-amber-900">امتیاز:</span>
+                    <span id="hud-score" class="text-lg sm:text-xl font-black text-amber-700">۰</span>
+                </div>
+                <div id="hud-station-box" class="hidden bg-emerald-100 px-3 py-1 rounded-xl border border-emerald-300 text-xs sm:text-sm font-black text-emerald-800">
+                    ایستگاه <span id="hud-station-num">۱</span> از ۵
+                </div>
+                <button onclick="toggleSound()" id="sound-btn" title="قطع و وصل صدا" class="w-10 h-10 rounded-xl bg-sky-500 hover:bg-sky-600 text-white flex items-center justify-center text-lg shadow transition">
+                    🔊
+                </button>
+                <button onclick="goHome()" title="بازگشت به نقشه ایستگاه‌ها" class="w-10 h-10 rounded-xl bg-rose-500 hover:bg-rose-600 text-white flex items-center justify-center text-lg shadow transition">
+                    🏠
+                </button>
+            </div>
+        </div>
+
+        <!-- نوار پیشرفت ایستگاه -->
+        <div id="progress-wrap" class="hidden mt-3 w-full bg-slate-200 h-3.5 rounded-full overflow-hidden p-0.5">
+            <div id="progress-bar" class="bg-gradient-to-l from-rose-500 via-amber-400 to-emerald-500 h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+        </div>
+    </header>
+
+    <!-- ================= بدنه اصلی بازی ================= -->
+    <main class="w-full max-w-6xl mx-auto flex-grow flex items-center justify-center">
+
+        <!-- ==================== صفحه شروع و نقشه ۵ ایستگاه ==================== -->
+        <section id="screen-home" class="w-full bg-white/95 backdrop-blur-md rounded-3xl shadow-xl border-4 border-rose-300 p-5 sm:p-8 text-center">
+            <div class="inline-block bg-amber-100 text-amber-900 font-extrabold px-4 py-1.5 rounded-full text-sm sm:text-base mb-3 border border-amber-300">
+                🌟 سلام پسر باهوش و قهرمان کلاس اول! 🌟
+            </div>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-800 mb-2">
+                به سرزمین نشانه «تـ ت» و توت‌فرنگی ترکیب‌ها خوش آمدی!
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto mb-5">
+                نام خودت را بنویس و از روی نقشه وارد ایستگاه‌ها شو تا با حل تمام تمرین‌های دفتر مشق، ستاره بگیری و کارنامه قهرمان دریافت کنی!
+            </p>
+
+            <!-- کادر وارد کردن نام دانش‌آموز -->
+            <div class="max-w-md mx-auto bg-rose-50 border-2 border-rose-200 rounded-2xl p-3.5 mb-6">
+                <label for="student-name" class="block text-xs sm:text-sm font-black text-rose-900 mb-2">
+                    ✍️ نام دانش‌آموز قهرمان (اختیاری):
+                </label>
+                <input id="student-name" type="text" maxlength="30" placeholder="پسر قهرمان کلاس اول"
+                       class="w-full text-center font-black text-base sm:text-lg text-slate-800 bg-white border-2 border-rose-300 focus:border-rose-500 focus:outline-none rounded-xl py-2.5 px-4 shadow-inner">
+            </div>
+
+            <!-- نقشه ۵ ایستگاه بازی -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 mb-7 text-right">
+                <button onclick="startStation(1, false)" id="map-card-1" class="btn-3d bg-rose-50 hover:bg-rose-100 border-3 border-rose-300 rounded-2xl p-4 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-3xl">🍓</span>
+                            <span id="map-star-1" class="text-xl">☆</span>
+                        </div>
+                        <h3 class="font-black text-rose-900 text-base sm:text-lg">ایستگاه ۱</h3>
+                        <p class="text-xs font-bold text-rose-700 mt-1">توت‌فرنگی دوستی و بادکنک‌های مثال</p>
+                    </div>
+                    <span class="mt-3 text-xs font-extrabold text-rose-600">شروع ایستگاه ⬅️</span>
+                </button>
+
+                <button onclick="startStation(2, false)" id="map-card-2" class="btn-3d bg-amber-50 hover:bg-amber-100 border-3 border-amber-300 rounded-2xl p-4 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-3xl">🔴</span>
+                            <span id="map-star-2" class="text-xl">☆</span>
+                        </div>
+                        <h3 class="font-black text-amber-900 text-base sm:text-lg">ایستگاه ۲</h3>
+                        <p class="text-xs font-bold text-amber-700 mt-1">دایره‌های صداکشی ۶ کلمه دفتر</p>
+                    </div>
+                    <span class="mt-3 text-xs font-extrabold text-amber-600">شروع ایستگاه ⬅️</span>
+                </button>
+
+                <button onclick="startStation(3, false)" id="map-card-3" class="btn-3d bg-emerald-50 hover:bg-emerald-100 border-3 border-emerald-300 rounded-2xl p-4 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-3xl">🎨</span>
+                            <span id="map-star-3" class="text-xl">☆</span>
+                        </div>
+                        <h3 class="font-black text-emerald-900 text-base sm:text-lg">ایستگاه ۳</h3>
+                        <p class="text-xs font-bold text-emerald-700 mt-1">رنگ‌آمیزی ترکیب‌ها در ۱۸ کلمه</p>
+                    </div>
+                    <span class="mt-3 text-xs font-extrabold text-emerald-600">شروع ایستگاه ⬅️</span>
+                </button>
+
+                <button onclick="startStation(4, false)" id="map-card-4" class="btn-3d bg-sky-50 hover:bg-sky-100 border-3 border-sky-300 rounded-2xl p-4 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-3xl">🖼️</span>
+                            <span id="map-star-4" class="text-xl">☆</span>
+                        </div>
+                        <h3 class="font-black text-sky-900 text-base sm:text-lg">ایستگاه ۴</h3>
+                        <p class="text-xs font-bold text-sky-700 mt-1">نقاشی‌ها را بشناس و نامشان را بنویس!</p>
+                    </div>
+                    <span class="mt-3 text-xs font-extrabold text-sky-600">شروع ایستگاه ⬅️</span>
+                </button>
+
+                <button onclick="startStation(5, false)" id="map-card-5" class="btn-3d bg-purple-50 hover:bg-purple-100 border-3 border-purple-300 rounded-2xl p-4 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-3xl">✏️</span>
+                            <span id="map-star-5" class="text-xl">☆</span>
+                        </div>
+                        <h3 class="font-black text-purple-900 text-base sm:text-lg">ایستگاه ۵</h3>
+                        <p class="text-xs font-bold text-purple-700 mt-1">نقطه‌گذاری با مداد جادویی</p>
+                    </div>
+                    <span class="mt-3 text-xs font-extrabold text-purple-600">شروع ایستگاه ⬅️</span>
+                </button>
+            </div>
+
+            <!-- دکمه شروع ماجراجویی کامل -->
+            <button onclick="startStation(1, true)" class="btn-3d w-full sm:w-auto bg-gradient-to-r from-rose-500 via-orange-500 to-emerald-500 hover:from-rose-600 hover:to-emerald-600 text-white text-xl sm:text-2xl font-black px-10 py-4 rounded-2xl inline-flex items-center justify-center gap-3">
+                <span>شروع ماجراجویی کامل (هر ۵ ایستگاه + کارنامه)</span>
+                <span class="text-2xl">🚀</span>
+            </button>
+        </section>
+
+        <!-- ==================== صفحه اجرای ۵ ایستگاه بازی ==================== -->
+        <section id="screen-play" class="hidden w-full bg-white/95 backdrop-blur-md rounded-3xl shadow-xl border-4 border-rose-300 p-4 sm:p-7">
+            <!-- سربرگ ایستگاه -->
+            <div class="text-center mb-4">
+                <span id="station-badge" class="inline-block bg-rose-100 text-rose-800 font-extrabold px-4 py-1 rounded-full text-sm mb-2">
+                    ایستگاه ۱
+                </span>
+                <h2 id="station-title" class="text-xl sm:text-3xl font-black text-slate-800">
+                    عنوان ایستگاه
+                </h2>
+            </div>
+
+            <!-- بنر بازخورد و تشویق -->
+            <div class="min-h-[3.2rem] mb-4 flex items-center justify-center">
+                <div id="feedback-box" class="hidden px-5 py-2 rounded-2xl font-black text-base sm:text-xl shadow-sm"></div>
+            </div>
+
+            <!-- ==================== ایستگاه ۱: توت‌فرنگی دوستی و بادکنک‌های مثال ==================== -->
+            <div id="view-s1" class="hidden">
+                <!-- سوئیچ بین بخش الف (توت‌فرنگی دوستی) و بخش ب (بادکنک‌های مثال) -->
+                <div class="flex justify-center gap-3 mb-5">
+                    <button onclick="switchS1Tab('A')" id="s1-tab-a" class="btn-3d px-4 py-2 rounded-2xl font-black text-sm sm:text-base">
+                        🍓 بخش الف: جدول توت‌فرنگی دوستی (۱۵ ترکیب)
+                    </button>
+                    <button onclick="switchS1Tab('B')" id="s1-tab-b" class="btn-3d px-4 py-2 rounded-2xl font-black text-sm sm:text-base">
+                        🎈 بخش ب: بادکنک‌های مثال ترکیب‌ها
+                    </button>
+                </div>
+
+                <!-- بخش الف: توت‌فرنگی دوستی -->
+                <div id="s1-part-a" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <!-- شکل توت‌فرنگی بزرگ با برگ سبز در بالا (۷ ستون) -->
+                    <div class="lg:col-span-7 flex flex-col items-center">
+                        <!-- برگ‌های سبز بالای توت‌فرنگی (SVG) -->
+                        <svg viewBox="0 0 320 62" class="w-72 sm:w-96 h-14 -mb-3 z-10 pointer-events-none">
+                            <path d="M35,55 Q70,12 115,42 Q135,5 160,38 Q185,5 205,42 Q250,12 285,55 Q225,45 160,55 Q95,45 35,55 Z"
+                                  fill="#16a34a" stroke="#15803d" stroke-width="4" stroke-linejoin="round"/>
+                            <path d="M155,34 L160,8 L168,34 Z" fill="#15803d"/>
+                        </svg>
+
+                        <!-- بدنه قرمز توت‌فرنگی شامل جدول ۵×۳ -->
+                        <div class="strawberry-body w-full max-w-md p-3 sm:p-5">
+                            <div class="bg-white/95 rounded-2xl border-3 border-sky-600 overflow-hidden shadow-inner">
+                                <!-- سرستون‌های جدول از راست به چپ: فلش، آ ا، اَ ـَ، او و -->
+                                <div class="grid grid-cols-4 bg-sky-100 border-b-3 border-sky-600 font-black text-lg sm:text-xl text-sky-950 text-center">
+                                    <div class="p-2 border-l-2 border-sky-600 text-rose-600 text-2xl">↖</div>
+                                    <div class="p-2 border-l-2 border-sky-600">آ &nbsp; ا</div>
+                                    <div class="p-2 border-l-2 border-sky-600">اَ &nbsp; ـَ</div>
+                                    <div class="p-2">او &nbsp; و</div>
+                                </div>
+
+                                <!-- ۵ ردیف صامت‌ها: بـ، تـ، سـ، مـ، د -->
+                                <div id="strawberry-grid" class="divide-y-2 divide-sky-500">
+                                    <!-- ردیف‌های توت‌فرنگی توسط JS ساخته می‌شوند -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- پنل انتخاب ترکیب برای خانه انتخاب‌شده از توت‌فرنگی (۵ ستون) -->
+                    <div class="lg:col-span-5 bg-amber-50 border-3 border-amber-300 rounded-3xl p-5 text-center">
+                        <span class="inline-block bg-amber-200 text-amber-950 font-black px-3 py-1 rounded-full text-xs mb-2">
+                            راهنمای دوستی حروف
+                        </span>
+                        <h3 id="s1-cell-prompt" class="text-xl sm:text-2xl font-black text-slate-800 mb-4">
+                            صامت «بـ» + مصوت «آ ا» = ؟
+                        </h3>
+                        <div id="s1-choices-box" class="grid grid-cols-3 gap-3 mb-4">
+                            <!-- گزینه‌های ترکیب -->
+                        </div>
+                        <p class="text-xs font-bold text-slate-500">
+                            روی هر خانه از توت‌فرنگی که بخواهی می‌توانی بزنی تا قرمز و پر شود! 🍓
+                        </p>
+                    </div>
+                </div>
+
+                <!-- بخش ب: ۴ بادکنک رنگی اطراف توت‌فرنگی -->
+                <div id="s1-part-b" class="hidden max-w-4xl mx-auto">
+                    <p class="text-center font-bold text-slate-700 text-sm sm:text-base mb-5">
+                        روی هر بادکنک بزن و کلمه‌ای که با آن ترکیب شروع می‌شود را انتخاب کن تا بادکنک بپرد و ستاره بگیری! 🎈
+                    </p>
+
+                    <!-- ۴ بادکنک: آبی (ما)، نارنجی (تو)، سبز (تـَ)، قرمز (تا) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mb-6">
+                        <button onclick="selectBalloon('ma')" id="balloon-ma" class="balloon-shape btn-3d bg-sky-100 border-4 border-sky-500 h-36 sm:h-44 flex flex-col items-center justify-center p-2">
+                            <span class="text-xs font-bold text-sky-700">بادکنک آبی</span>
+                            <span class="fa-text text-4xl sm:text-5xl font-black text-sky-900">ما</span>
+                            <span id="balloon-word-ma" class="text-xs sm:text-sm font-black text-emerald-700 mt-1"></span>
+                        </button>
+
+                        <button onclick="selectBalloon('tu')" id="balloon-tu" class="balloon-shape btn-3d bg-orange-100 border-4 border-orange-500 h-36 sm:h-44 flex flex-col items-center justify-center p-2">
+                            <span class="text-xs font-bold text-orange-700">بادکنک نارنجی</span>
+                            <span class="fa-text text-4xl sm:text-5xl font-black text-orange-900">تو</span>
+                            <span id="balloon-word-tu" class="text-xs sm:text-sm font-black text-emerald-700 mt-1"></span>
+                        </button>
+
+                        <button onclick="selectBalloon('ta2')" id="balloon-ta2" class="balloon-shape btn-3d bg-emerald-100 border-4 border-emerald-500 h-36 sm:h-44 flex flex-col items-center justify-center p-2">
+                            <span class="text-xs font-bold text-emerald-700">بادکنک سبز</span>
+                            <span class="fa-text text-4xl sm:text-5xl font-black text-emerald-900">تـَ</span>
+                            <span id="balloon-word-ta2" class="text-xs sm:text-sm font-black text-emerald-700 mt-1"></span>
+                        </button>
+
+                        <button onclick="selectBalloon('ta')" id="balloon-ta" class="balloon-shape btn-3d bg-rose-100 border-4 border-rose-500 h-36 sm:h-44 flex flex-col items-center justify-center p-2">
+                            <span class="text-xs font-bold text-rose-700">بادکنک قرمز</span>
+                            <span class="fa-text text-4xl sm:text-5xl font-black text-rose-900">تا</span>
+                            <span id="balloon-word-ta" class="text-xs sm:text-sm font-black text-emerald-700 mt-1"></span>
+                        </button>
+                    </div>
+
+                    <!-- گزینه‌های مثال برای بادکنک انتخاب‌شده -->
+                    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-4 sm:p-5 text-center">
+                        <p id="balloon-question-text" class="font-black text-lg text-sky-900 mb-3">
+                            کدام کلمه با ترکیب «ما» شروع می‌شود؟
+                        </p>
+                        <div id="balloon-options-box" class="flex flex-wrap justify-center gap-3">
+                            <!-- گزینه‌های کلمه مثال -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== ایستگاه ۲: دایره‌های صداکشی کلمه‌ها (صفحه ۲ مشق) ==================== -->
+            <div id="view-s2" class="hidden max-w-4xl mx-auto">
+                <p class="text-center font-bold text-slate-700 text-sm sm:text-base mb-5">
+                    صداهای سازنده کلمه فعال را به ترتیب از راست به چپ انتخاب کن تا درون دایره‌های رنگی بنشینند!
+                </p>
+
+                <!-- نمایش ۶ کلمه دفتر مشق همراه با دایره‌های رنگی -->
+                <div id="s2-words-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                    <!-- ۶ کارت کلمه و دایره‌های صداکشی -->
+                </div>
+
+                <!-- کارت‌های صدا در پایین برای کلیک و پر کردن دایره‌ها -->
+                <div class="bg-amber-50 border-3 border-amber-300 rounded-3xl p-4 sm:p-5 text-center">
+                    <p id="s2-active-prompt" class="font-black text-base sm:text-lg text-amber-950 mb-3">
+                        صداهای کلمه «تاب» را به ترتیب انتخاب کن:
+                    </p>
+                    <div id="s2-sound-buttons" class="flex flex-wrap justify-center gap-2.5 sm:gap-3">
+                        <!-- دکمه‌های صدا: تـ، ا، ب، بـ، ـَ، سـ، ت، د، و -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== ایستگاه ۳: رنگ‌آمیزی ترکیب‌ها در کلمه‌ها (بخش اول صفحه ۳) ==================== -->
+            <div id="view-s3" class="hidden max-w-5xl mx-auto">
+                <p class="text-center font-bold text-slate-700 text-sm sm:text-base mb-4">
+                    ابتدا یک ترکیب رنگی را از پالت بالا انتخاب کن و سپس روی تمام کلمه‌هایی که آن ترکیب را دارند کلیک کن! 🎨
+                </p>
+
+                <!-- پالت رنگ ۵تایی مطابق بالای صفحه سوم مشق -->
+                <div id="s3-palette" class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 bg-slate-100 p-3.5 rounded-3xl border-2 border-slate-300 mb-6">
+                    <!-- ۵ دکمه پالت: تـَ (آبی روشن)، تا (سبز)، تو (نارنجی)، دَ (زرد)، دا (صورتی/قرمز) -->
+                </div>
+
+                <!-- ۱۸ کلمه دقیق دفتر مشق در ۳ ردیف ۶تایی -->
+                <div id="s3-words-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
+                    <!-- ۱۸ کارت کلمه -->
+                </div>
+            </div>
+
+            <!-- ==================== ایستگاه ۴: نقاشی‌ها را بشناس و بنویس! (بخش دوم صفحه ۳) ==================== -->
+            <div id="view-s4" class="hidden max-w-5xl mx-auto">
+                <p class="text-center font-bold text-slate-700 text-sm sm:text-base mb-5">
+                    روی هر نقاشی بزن و با حروف و ترکیب‌های پایین، نام آن را کامل کن! ✍️
+                </p>
+
+                <!-- ۶ کارت نقاشی SVG دقیق مطابق صفحه سوم دفتر مشق -->
+                <div id="s4-drawings-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+                    <!-- ۶ کارت نقاشی -->
+                </div>
+
+                <!-- کیبورد حروف و ترکیب‌های املایی برای تصویر فعال -->
+                <div class="bg-sky-50 border-3 border-sky-300 rounded-3xl p-4 sm:p-5 text-center max-w-2xl mx-auto">
+                    <div class="flex items-center justify-between mb-3">
+                        <span id="s4-active-label" class="font-black text-sky-900 text-base sm:text-lg">
+                            در حال نوشتن نام تصویر ۱:
+                        </span>
+                        <button onclick="clearS4Current()" class="btn-3d bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold px-3.5 py-1.5 rounded-xl text-xs sm:text-sm">
+                            پاک کردن ⌫
+                        </button>
+                    </div>
+                    <div id="s4-letter-buttons" class="flex flex-wrap justify-center gap-2.5">
+                        <!-- دکمه‌های حروف و ترکیب‌های مورد نیاز -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== ایستگاه ۵: نقطه‌گذاری با مداد جادویی (بخش سوم صفحه ۳) ==================== -->
+            <div id="view-s5" class="hidden max-w-5xl mx-auto">
+                <p class="text-center font-bold text-slate-700 text-sm sm:text-base mb-5">
+                    کلمه‌ها را بخوان و برای کلمه‌های بی‌نقطه یا ناقص، با <strong>مداد جادویی ✏️</strong> نقطه‌های درست را سر جایشان بگذار!
+                </p>
+
+                <!-- ردیف بالا (۵ کلمه) و ردیف پایین (۵ کلمه) دقیقاً مطابق انتهای صفحه سوم مشق -->
+                <div class="space-y-6">
+                    <div class="bg-rose-50/70 border-2 border-rose-200 rounded-3xl p-4">
+                        <span class="inline-block bg-rose-200 text-rose-900 font-black text-xs px-3 py-1 rounded-full mb-3">
+                            ⬅️ ردیف اول دفتر مشق
+                        </span>
+                        <div id="s5-row-1" class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                            <!-- ۵ کلمه ردیف اول -->
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-50/70 border-2 border-indigo-200 rounded-3xl p-4">
+                        <span class="inline-block bg-indigo-200 text-indigo-900 font-black text-xs px-3 py-1 rounded-full mb-3">
+                            ⬅️ ردیف دوم دفتر مشق
+                        </span>
+                        <div id="s5-row-2" class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                            <!-- ۵ کلمه ردیف دوم -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== صفحه پایانی: کارنامه قهرمان نشانه «تـ ت» ==================== -->
+        <section id="screen-victory" class="hidden w-full bg-white/95 backdrop-blur-md rounded-3xl shadow-2xl border-4 border-amber-400 p-6 sm:p-10 text-center">
+            <div class="text-6xl sm:text-7xl mb-2 animate-bounce">🏆</div>
+            <h2 class="text-2xl sm:text-4xl font-black text-rose-700 mb-2">
+                هزار آفرین <span id="victory-student-name" class="text-emerald-600">پسر قهرمان کلاس اول</span>!
+            </h2>
+            <p class="text-slate-600 text-base sm:text-xl font-bold mb-6">
+                تو تمام تمرین‌های نشانه «تـ ت»، توت‌فرنگی ترکیب‌ها و صداکشی را عالی انجام دادی!
+            </p>
+
+            <!-- کارت کارنامه رسمی -->
+            <div class="max-w-xl mx-auto bg-gradient-to-br from-rose-50 via-white to-amber-50 rounded-3xl border-4 border-dashed border-rose-400 p-5 sm:p-6 mb-7 shadow-inner">
+                <div class="text-sm sm:text-base font-black text-rose-900 border-b-2 border-rose-200 pb-3 mb-4">
+                    🏫 دبستان پسرانه برکت — پایه اول — آموزگار خانم یحیائی
+                </div>
+
+                <div class="text-5xl sm:text-6xl mb-3 tracking-widest">⭐⭐⭐⭐⭐</div>
+
+                <div class="bg-white rounded-2xl py-3 px-4 border-2 border-emerald-200 mb-4 shadow-sm">
+                    <span class="text-slate-500 font-bold text-sm">مجموع امتیاز قهرمان در کارنامه:</span>
+                    <div id="victory-score" class="text-3xl sm:text-4xl font-black text-emerald-600 mt-1">۳۵۰ امتیاز</div>
+                </div>
+
+                <p class="text-xs font-bold text-slate-500 mb-2">مهارت‌هایی که در این ماجراجویی فتح کردی:</p>
+                <div class="flex flex-wrap justify-center gap-2 text-xs sm:text-sm font-black">
+                    <span class="bg-rose-100 text-rose-900 px-3 py-1 rounded-xl">🍓 جدول توت‌فرنگی ۱۵ ترکیب</span>
+                    <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-xl">🔴 صداکشی دایره‌ای</span>
+                    <span class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-xl">🎨 تشخیص ترکیب در ۱۸ کلمه</span>
+                    <span class="bg-sky-100 text-sky-900 px-3 py-1 rounded-xl">🖼️ املای تصویری ۶ نقاشی</span>
+                    <span class="bg-purple-100 text-purple-900 px-3 py-1 rounded-xl">✏️ نقطه‌گذاری دقیق</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="startStation(1, true)" class="btn-3d w-full sm:w-auto bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white text-xl font-black px-8 py-4 rounded-2xl">
+                    بازی مجدد 🔄
+                </button>
+                <button onclick="goHome()" class="btn-3d w-full sm:w-auto bg-rose-500 hover:bg-rose-600 text-white text-xl font-black px-8 py-4 rounded-2xl">
+                    بازگشت به نقشه ایستگاه‌ها 🏠
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- فوتر -->
+    <footer class="text-center text-xs sm:text-sm font-bold text-slate-600 mt-4 py-2">
+        طراحی‌شده با عشق برای پسران عزیز پایه اول دبستان پسرانه برکت • آموزگار: خانم یحیائی
+    </footer>
+
+    <!-- ================= منطق برنامه، داده‌های ۳ صفحه دفتر مشق و موتور صوتی ================= -->
+    <script>
+        // ================= ۱. داده‌های ایستگاه اول: توت‌فرنگی دوستی و بادکنک‌ها =================
+        const STRAWBERRY_ROWS = [
+            { c: 'بـ', cells: ['با', 'بـَ', 'بو'] },
+            { c: 'تـ', cells: ['تا', 'تـَ', 'تو'] },
+            { c: 'سـ', cells: ['سا', 'سـَ', 'سو'] },
+            { c: 'مـ', cells: ['ما', 'مـَ', 'مو'] },
+            { c: 'د',  cells: ['دا', 'دَ', 'دو'] }
+        ];
+        const VOWEL_HEADERS = ['آ ا', 'اَ ـَ', 'او و'];
+        const ALL_15_SYLLABLES = ['با', 'بـَ', 'بو', 'تا', 'تـَ', 'تو', 'سا', 'سـَ', 'سو', 'ما', 'مـَ', 'مو', 'دا', 'دَ', 'دو'];
+
+        const BALLOONS_DATA = {
+            ma:  { syllable: 'ما',  colorName: 'آبی',    correct: 'مادَر', options: ['مادَر', 'توپ', 'تَب', 'تاس'] },
+            tu:  { syllable: 'تو',  colorName: 'نارنجی', correct: 'توت',   options: ['توت', 'ماست', 'تاب', 'بَستَنی'] },
+            ta2: { syllable: 'تـَ', colorName: 'سبز',    correct: 'تَب',   options: ['تَب', 'مادَر', 'سوت', 'توپ'] },
+            ta:  { syllable: 'تا',  colorName: 'قرمز',   correct: 'تاب',   options: ['تاب', 'توت', 'ماست', 'تَبر'] }
+        };
+
+        // ================= ۲. داده‌های ایستگاه دوم: دایره‌های صداکشی (صفحه ۲ مشق) =================
+        const S2_WORDS = [
+            { id: 'tab',   word: 'تاب',  sounds: ['تـ', 'ا', 'ب'],       ringColor: 'border-rose-500 bg-rose-50 text-rose-800',   filledBg: 'bg-rose-500 border-rose-700 text-white' },
+            { id: 'bast',  word: 'بَست', sounds: ['بـ', 'ـَ', 'سـ', 'ت'], ringColor: 'border-orange-500 bg-orange-50 text-orange-800', filledBg: 'bg-orange-500 border-orange-700 text-white' },
+            { id: 'dast',  word: 'دَست', sounds: ['د', 'ـَ', 'سـ', 'ت'],  ringColor: 'border-emerald-600 bg-emerald-50 text-emerald-800', filledBg: 'bg-emerald-600 border-emerald-800 text-white' },
+            { id: 'toot',  word: 'توت',  sounds: ['تـ', 'و', 'ت'],       ringColor: 'border-amber-400 bg-amber-50 text-amber-800', filledBg: 'bg-amber-400 border-amber-600 text-slate-900' },
+            { id: 'soot',  word: 'سوت',  sounds: ['سـ', 'و', 'ت'],       ringColor: 'border-rose-500 bg-rose-50 text-rose-800',   filledBg: 'bg-rose-500 border-rose-700 text-white' },
+            { id: 'doost', word: 'دوست', sounds: ['د', 'و', 'سـ', 'ت'],  ringColor: 'border-orange-500 bg-orange-50 text-orange-800', filledBg: 'bg-orange-500 border-orange-700 text-white' }
+        ];
+        const S2_SOUND_BANK = ['تـ', 'ا', 'ب', 'بـ', 'ـَ', 'سـ', 'ت', 'د', 'و'];
+
+        // ================= ۳. داده‌های ایستگاه سوم: رنگ‌آمیزی ترکیب‌ها در ۱۸ کلمه =================
+        const S3_PALETTE = [
+            { id: 'ta2', label: 'تـَ', bgClass: 'bg-sky-300 border-sky-600 text-sky-950',      badgeClass: 'bg-sky-300 text-sky-950' },
+            { id: 'ta',  label: 'تا',  bgClass: 'bg-emerald-400 border-emerald-700 text-white', badgeClass: 'bg-emerald-400 text-white' },
+            { id: 'tu',  label: 'تو',  bgClass: 'bg-orange-400 border-orange-700 text-white',   badgeClass: 'bg-orange-400 text-white' },
+            { id: 'da2', label: 'دَ',  bgClass: 'bg-amber-300 border-amber-600 text-amber-950', badgeClass: 'bg-amber-300 text-amber-950' },
+            { id: 'da',  label: 'دا',  bgClass: 'bg-rose-400 border-rose-700 text-white',       badgeClass: 'bg-rose-400 text-white' }
+        ];
+
+        // ۱۸ کلمه دقیق دفتر مشق به ترتیب ۳ ردیف ۶تایی
+        const S3_WORDS_18 = [
+            // ردیف اول
+            { id: 0,  word: 'تَب',     target: 'ta2', parts: ['تـَ', 'ب'] },
+            { id: 1,  word: 'تَماس',   target: 'ta2', parts: ['تـَ', 'ماس'] },
+            { id: 2,  word: 'تار',     target: 'ta',  parts: ['تا', 'ر'] },
+            { id: 3,  word: 'دَست',    target: 'da2', parts: ['دَ', 'ست'] },
+            { id: 4,  word: 'تَبریز',  target: 'ta2', parts: ['تـَ', 'بریز'] },
+            { id: 5,  word: 'دامَن',   target: 'da',  parts: ['دا', 'مَن'] },
+            // ردیف دوم
+            { id: 6,  word: 'تَمرین',  target: 'ta2', parts: ['تـَ', 'مرین'] },
+            { id: 7,  word: 'توس',     target: 'tu',  parts: ['تو', 'س'] },
+            { id: 8,  word: 'گیتار',   target: 'ta',  parts: ['گیـ', 'تا', 'ر'] },
+            { id: 9,  word: 'دَستور',  target: 'da2', parts: ['دَ', 'ستور'] },
+            { id: 10, word: 'دانا',    target: 'da',  parts: ['دا', 'نا'] },
+            { id: 11, word: 'تانک',    target: 'ta',  parts: ['تا', 'نک'] },
+            // ردیف سوم
+            { id: 12, word: 'تَپِش',   target: 'ta2', parts: ['تـَ', 'پِش'] },
+            { id: 13, word: 'تاس',     target: 'ta',  parts: ['تا', 'س'] },
+            { id: 14, word: 'کِتاب',   target: 'ta',  parts: ['کِـ', 'تا', 'ب'] },
+            { id: 15, word: 'دَهان',   target: 'da2', parts: ['دَ', 'هان'] },
+            { id: 16, word: 'دارایی',  target: 'da',  parts: ['دا', 'رایی'] },
+            { id: 17, word: 'تَمیز',   target: 'ta2', parts: ['تـَ', 'میز'] }
+        ];
+
+        // ================= ۴. داده‌های ایستگاه چهارم: ۶ نقاشی صفحه ۳ مشق =================
+        const S4_DRAWINGS = [
+            {
+                id: 'toot',
+                answer: 'توت',
+                tiles: ['تو', 'ت'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <path d="M40,26 Q60,8 80,26 Q65,24 60,30 Q55,24 40,26 Z" fill="#16a34a" stroke="#15803d" stroke-width="2.5"/>
+                        <path d="M44,28 C32,38 34,64 60,76 C86,64 88,38 76,28 Z" fill="#fda4af" stroke="#e11d48" stroke-width="3"/>
+                        <circle cx="52" cy="44" r="2" fill="#be123c"/><circle cx="68" cy="44" r="2" fill="#be123c"/><circle cx="60" cy="58" r="2" fill="#be123c"/>
+                      </svg>`
+            },
+            {
+                id: 'dast',
+                answer: 'دَست',
+                tiles: ['دَ', 'سـ', 'ت'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <path d="M42,75 L42,46 L30,36 A4,4 0 0,1 36,30 L46,38 L46,18 A4,4 0 0,1 54,18 L54,36 L58,14 A4,4 0 0,1 66,14 L66,36 L70,18 A4,4 0 0,1 78,18 L78,40 L84,26 A4,4 0 0,1 90,30 L80,55 L76,75 Z"
+                              fill="#fde68a" stroke="#b45309" stroke-width="3" stroke-linejoin="round"/>
+                      </svg>`
+            },
+            {
+                id: 'tas',
+                answer: 'تاس',
+                tiles: ['تا', 'س'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <polygon points="35,28 65,16 92,28 62,40" fill="#f8fafc" stroke="#1e293b" stroke-width="3"/>
+                        <polygon points="35,28 62,40 62,74 35,62" fill="#e2e8f0" stroke="#1e293b" stroke-width="3"/>
+                        <polygon points="62,40 92,28 92,62 62,74" fill="#cbd5e1" stroke="#1e293b" stroke-width="3"/>
+                        <circle cx="63" cy="28" r="3" fill="#0f172a"/>
+                        <circle cx="44" cy="42" r="3" fill="#0f172a"/><circle cx="53" cy="58" r="3" fill="#0f172a"/>
+                        <circle cx="72" cy="44" r="3" fill="#0f172a"/><circle cx="77" cy="52" r="3" fill="#0f172a"/><circle cx="83" cy="60" r="3" fill="#0f172a"/>
+                      </svg>`
+            },
+            {
+                id: 'tab',
+                answer: 'تاب',
+                tiles: ['تا', 'ب'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <path d="M22,76 L42,16 L78,16 L98,76" fill="none" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <line x1="48" y1="16" x2="48" y2="56" stroke="#64748b" stroke-width="2.5"/>
+                        <line x1="72" y1="16" x2="72" y2="56" stroke="#64748b" stroke-width="2.5"/>
+                        <rect x="42" y="54" width="36" height="8" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+                      </svg>`
+            },
+            {
+                id: 'badam',
+                answer: 'بادام',
+                tiles: ['با', 'دا', 'م'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <path d="M26,56 C26,34 62,22 94,34 C86,62 52,72 26,56 Z" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+                        <circle cx="50" cy="46" r="2" fill="#451a03"/><circle cx="64" cy="42" r="2" fill="#451a03"/><circle cx="60" cy="53" r="2" fill="#451a03"/><circle cx="74" cy="47" r="2" fill="#451a03"/>
+                      </svg>`
+            },
+            {
+                id: 'mast',
+                answer: 'ماست',
+                tiles: ['ما', 'سـ', 'ت'],
+                svg: `<svg viewBox="0 0 120 90" class="w-28 h-20 mx-auto">
+                        <rect x="36" y="26" width="48" height="48" rx="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="3"/>
+                        <rect x="33" y="18" width="54" height="10" rx="4" fill="#16a34a" stroke="#14532d" stroke-width="2.5"/>
+                        <text x="60" y="56" text-anchor="middle" font-size="14" font-weight="900" fill="#0f172a">ماست</text>
+                      </svg>`
+            }
+        ];
+        const S4_KEYBOARD = ['تو', 'ت', 'دَ', 'سـ', 'تا', 'س', 'ب', 'با', 'دا', 'م', 'ما'];
+
+        // ================= ۵. داده‌های ایستگاه پنجم: نقطه‌گذاری با مداد جادویی =================
+        const S5_ROW1 = [
+            { id: 'r1_1', broken: 'ٮمام',  fixed: 'تَمام', hint: '۲ نقطه بالای «تـَ»', needsDot: true },
+            { id: 'r1_2', broken: 'دوست', fixed: 'دوست', hint: 'نقطه‌ها کامل است (روخوانی)', needsDot: false },
+            { id: 'r1_3', broken: 'ٮوت',   fixed: 'توت',   hint: '۲ نقطه بالای «تـ»', needsDot: true },
+            { id: 'r1_4', broken: 'سوت',   fixed: 'سوت',   hint: 'نقطه‌ها کامل است (روخوانی)', needsDot: false },
+            { id: 'r1_5', broken: 'ٮَست',  fixed: 'بَست',  hint: '۱ نقطه زیر «بـَ»', needsDot: true }
+        ];
+        const S5_ROW2 = [
+            { id: 'r2_1', broken: 'سوٮ',   fixed: 'سوت',   hint: '۲ نقطه بالای «ت»', needsDot: true },
+            { id: 'r2_2', broken: 'ٮَسٮ',  fixed: 'بَست',  hint: '۱ نقطه زیر «بـَ» و ۲ نقطه بالای «ت»', needsDot: true },
+            { id: 'r2_3', broken: 'ٮام',   fixed: 'بام',   hint: '۱ نقطه زیر «بـ»', needsDot: true },
+            { id: 'r2_4', broken: 'دوسٮ',  fixed: 'دوست',  hint: '۲ نقطه بالای «ت»', needsDot: true },
+            { id: 'r2_5', broken: 'ٮوٮ',   fixed: 'توت',   hint: '۲ نقطه اول و ۲ نقطه آخر', needsDot: true }
+        ];
+
+        const PRAISES = [
+            'آفرین قهرمان! عالی بود! 🌟',
+            'هزار آفرین پسر باهوش! 👏',
+            'باریکلا! خانم یحیائی بهت افتخار می‌کنه! 🎉',
+            'فوق‌العاده بود! ادامه بده 🚀',
+            'چه پسر دقیق و زرنگی! ⭐'
+        ];
+
+        // ================= متغیرهای وضعیت بازی =================
+        let currentStation = 1;
+        let isFullJourney = true;
+        let score = 0;
+        let soundOn = true;
+        let completedStations = new Set();
+
+        // وضعیت ایستگاه ۱
+        let s1SelectedCell = { r: 0, c: 0 };
+        let s1StrawberrySolved = {};
+        let s1ActiveBalloon = 'ma';
+        let s1BalloonsSolved = {};
+
+        // وضعیت ایستگاه ۲
+        let s2ActiveWordId = 'tab';
+        let s2ProgressMap = {}; // { tab: ['تـ'], ... }
+
+        // وضعیت ایستگاه ۳
+        let s3ActivePaletteId = 'ta2';
+        let s3ColoredWords = {}; // { 0: 'ta2', ... }
+
+        // وضعیت ایستگاه ۴
+        let s4ActiveDrawingId = 'toot';
+        let s4TypedMap = {}; // { toot: ['تو'], ... }
+        let s4SolvedMap = {};
+
+        // وضعیت ایستگاه ۵
+        let s5SolvedSet = new Set();
+
+        // ================= موتور افکت‌های صوتی شاد (Web Audio API) =================
+        let audioCtx = null;
+
+        function playSound(type) {
+            if (!soundOn) return;
+            try {
+                if (!audioCtx) {
+                    const AC = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AC();
+                }
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+                const now = audioCtx.currentTime;
+
+                if (type === 'click') {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(560, now);
+                    osc.frequency.exponentialRampToValueAtTime(750, now + 0.07);
+                    gain.gain.setValueAtTime(0.14, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.07);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.07);
+                } else if (type === 'success') {
+                    [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + i * 0.08);
+                        gain.gain.setValueAtTime(0.18, now + i * 0.08);
+                        gain.gain.exponentialRampToValueAtTime(0.01, now + i * 0.08 + 0.24);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now + i * 0.08);
+                        osc.stop(now + i * 0.08 + 0.24);
+                    });
+                } else if (type === 'error') {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(255, now);
+                    osc.frequency.linearRampToValueAtTime(200, now + 0.22);
+                    gain.gain.setValueAtTime(0.13, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.22);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.22);
+                } else if (type === 'win') {
+                    const melody = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+                    const times = [0, 0.12, 0.24, 0.36, 0.52, 0.66];
+                    melody.forEach((f, i) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(f, now + times[i]);
+                        gain.gain.setValueAtTime(0.22, now + times[i]);
+                        gain.gain.exponentialRampToValueAtTime(0.01, now + times[i] + 0.34);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now + times[i]);
+                        osc.stop(now + times[i] + 0.34);
+                    });
+                }
+            } catch (e) {}
+        }
+
+        function toggleSound() {
+            soundOn = !soundOn;
+            document.getElementById('sound-btn').textContent = soundOn ? '🔊' : '🔇';
+            if (soundOn) playSound('click');
+        }
+
+        // ================= توابع کمکی =================
+        function faNum(n) {
+            const d = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+            return n.toString().replace(/\d/g, x => d[x]);
+        }
+
+        function shuffle(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function addScore(pts) {
+            score += pts;
+            document.getElementById('hud-score').textContent = faNum(score);
+        }
+
+        function setProgress(pct) {
+            document.getElementById('progress-bar').style.width = `${Math.min(100, Math.max(0, pct))}%`;
+        }
+
+        function showFeedback(text, isSuccess) {
+            const box = document.getElementById('feedback-box');
+            box.textContent = text;
+            box.className = 'px-5 py-2 rounded-2xl font-black text-base sm:text-xl shadow-sm border-2 ';
+            if (isSuccess) {
+                box.classList.add('bg-emerald-100', 'text-emerald-800', 'border-emerald-400', 'animate-pop');
+            } else {
+                box.classList.add('bg-amber-100', 'text-amber-800', 'border-amber-400', 'animate-shake');
+            }
+        }
+
+        function hideFeedback() {
+            document.getElementById('feedback-box').classList.add('hidden');
+        }
+
+        function randomPraise() {
+            return PRAISES[Math.floor(Math.random() * PRAISES.length)];
+        }
+
+        // ================= ناوبری صفحات =================
+        function goHome() {
+            playSound('click');
+            document.getElementById('screen-play').classList.add('hidden');
+            document.getElementById('screen-victory').classList.add('hidden');
+            document.getElementById('hud-station-box').classList.add('hidden');
+            document.getElementById('progress-wrap').classList.add('hidden');
+            document.getElementById('screen-home').classList.remove('hidden');
+
+            // به‌روزرسانی ستاره‌های نقشه ایستگاه‌ها
+            [1, 2, 3, 4, 5].forEach(num => {
+                const starEl = document.getElementById(`map-star-${num}`);
+                if (completedStations.has(num)) {
+                    starEl.textContent = '⭐';
+                }
+            });
+        }
+
+        function startStation(num, fullMode) {
+            playSound('click');
+            currentStation = num;
+            isFullJourney = fullMode;
+            if (fullMode) {
+                score = 0;
+                addScore(0);
+            }
+
+            document.getElementById('screen-home').classList.add('hidden');
+            document.getElementById('screen-victory').classList.add('hidden');
+            document.getElementById('screen-play').classList.remove('hidden');
+            document.getElementById('hud-station-box').classList.remove('hidden');
+            document.getElementById('progress-wrap').classList.remove('hidden');
+
+            initStation(num);
+        }
+
+        function initStation(num) {
+            currentStation = num;
+            hideFeedback();
+            setProgress(0);
+            document.getElementById('hud-station-num').textContent = faNum(num);
+
+            ['view-s1', 'view-s2', 'view-s3', 'view-s4', 'view-s5'].forEach(id => {
+                document.getElementById(id).classList.add('hidden');
+            });
+
+            if (num === 1) {
+                document.getElementById('station-badge').textContent = '🍓 ایستگاه ۱ از ۵';
+                document.getElementById('station-title').textContent = 'جدول توت‌فرنگی دوستی و بادکنک‌های مثال';
+                document.getElementById('view-s1').classList.remove('hidden');
+                setupStation1();
+            } else if (num === 2) {
+                document.getElementById('station-badge').textContent = '🔴 ایستگاه ۲ از ۵';
+                document.getElementById('station-title').textContent = 'دایره‌های صداکشی ۶ کلمه دفتر مشق';
+                document.getElementById('view-s2').classList.remove('hidden');
+                setupStation2();
+            } else if (num === 3) {
+                document.getElementById('station-badge').textContent = '🎨 ایستگاه ۳ از ۵';
+                document.getElementById('station-title').textContent = 'رنگ‌آمیزی ترکیب‌ها در ۱۸ کلمه';
+                document.getElementById('view-s3').classList.remove('hidden');
+                setupStation3();
+            } else if (num === 4) {
+                document.getElementById('station-badge').textContent = '🖼️ ایستگاه ۴ از ۵';
+                document.getElementById('station-title').textContent = 'نقاشی‌ها را بشناس و نامشان را بنویس!';
+                document.getElementById('view-s4').classList.remove('hidden');
+                setupStation4();
+            } else if (num === 5) {
+                document.getElementById('station-badge').textContent = '✏️ ایستگاه ۵ از ۵';
+                document.getElementById('station-title').textContent = 'نقطه‌گذاری با مداد جادویی';
+                document.getElementById('view-s5').classList.remove('hidden');
+                setupStation5();
+            }
+        }
+
+        function completeStation() {
+            completedStations.add(currentStation);
+            setProgress(100);
+            setTimeout(() => {
+                if (isFullJourney && currentStation < 5) {
+                    initStation(currentStation + 1);
+                } else {
+                    showVictoryReport();
+                }
+            }, 1300);
+        }
+
+        // ================= ایستگاه ۱: توت‌فرنگی دوستی و بادکنک‌های مثال =================
+        function setupStation1() {
+            s1SelectedCell = { r: 0, c: 0 };
+            s1StrawberrySolved = {};
+            s1ActiveBalloon = 'ma';
+            s1BalloonsSolved = {};
+            switchS1Tab('A');
+            renderStrawberryGrid();
+            renderS1Choices();
+            renderBalloonsPanel();
+        }
+
+        function switchS1Tab(tab) {
+            playSound('click');
+            const tabA = document.getElementById('s1-tab-a');
+            const tabB = document.getElementById('s1-tab-b');
+            if (tab === 'A') {
+                tabA.className = 'btn-3d px-4 py-2 rounded-2xl font-black text-sm sm:text-base bg-rose-500 text-white ring-4 ring-rose-200';
+                tabB.className = 'btn-3d px-4 py-2 rounded-2xl font-bold text-sm sm:text-base bg-white text-slate-600 border-2 border-slate-200';
+                document.getElementById('s1-part-a').classList.remove('hidden');
+                document.getElementById('s1-part-b').classList.add('hidden');
+            } else {
+                tabB.className = 'btn-3d px-4 py-2 rounded-2xl font-black text-sm sm:text-base bg-amber-500 text-white ring-4 ring-amber-200';
+                tabA.className = 'btn-3d px-4 py-2 rounded-2xl font-bold text-sm sm:text-base bg-white text-slate-600 border-2 border-slate-200';
+                document.getElementById('s1-part-b').classList.remove('hidden');
+                document.getElementById('s1-part-a').classList.add('hidden');
+            }
+        }
+
+        function renderStrawberryGrid() {
+            const grid = document.getElementById('strawberry-grid');
+            grid.innerHTML = '';
+
+            STRAWBERRY_ROWS.forEach((rowObj, rIdx) => {
+                const rowEl = document.createElement('div');
+                rowEl.className = 'grid grid-cols-4 text-center items-center';
+
+                // ستون اول از راست: صامت ردیف
+                const cLabel = document.createElement('div');
+                cLabel.className = 'p-2.5 sm:p-3 border-l-2 border-sky-500 bg-sky-50 font-black text-2xl sm:text-3xl text-sky-700';
+                cLabel.textContent = rowObj.c;
+                rowEl.appendChild(cLabel);
+
+                // ۳ خانه ترکیب ردیف
+                rowObj.cells.forEach((syllable, cIdx) => {
+                    const key = `${rIdx}-${cIdx}`;
+                    const solved = !!s1StrawberrySolved[key];
+                    const isSelected = s1SelectedCell && s1SelectedCell.r === rIdx && s1SelectedCell.c === cIdx;
+
+                    const btn = document.createElement('button');
+                    btn.className = `p-2.5 sm:p-3 ${cIdx < 2 ? 'border-l-2 border-sky-500' : ''} fa-text text-2xl sm:text-3xl font-black transition ${
+                        solved
+                            ? 'bg-rose-500 text-white shadow-inner'
+                            : isSelected
+                                ? 'bg-amber-200 ring-inset ring-4 ring-amber-500 text-amber-900'
+                                : 'bg-white hover:bg-rose-50 text-slate-300'
+                    }`;
+                    btn.textContent = solved ? syllable : '؟';
+                    btn.onclick = () => {
+                        if (!solved) {
+                            playSound('click');
+                            s1SelectedCell = { r: rIdx, c: cIdx };
+                            renderStrawberryGrid();
+                            renderS1Choices();
+                        }
+                    };
+                    rowEl.appendChild(btn);
+                });
+
+                grid.appendChild(rowEl);
+            });
+        }
+
+        function renderS1Choices() {
+            if (!s1SelectedCell) return;
+            const { r, c } = s1SelectedCell;
+            const rowObj = STRAWBERRY_ROWS[r];
+            const targetSyllable = rowObj.cells[c];
+
+            document.getElementById('s1-cell-prompt').innerHTML = `
+                صامت <span class="text-sky-600">«${rowObj.c}»</span> + مصوت <span class="text-orange-600">«${VOWEL_HEADERS[c]}»</span> = ؟
+            `;
+
+            // ساخت ۶ گزینه (۱ گزینه درست + ۵ گزینه انحرافی از ترکیب‌ها)
+            const distractors = shuffle(ALL_15_SYLLABLES.filter(s => s !== targetSyllable)).slice(0, 5);
+            const options = shuffle([targetSyllable, ...distractors]);
+
+            const box = document.getElementById('s1-choices-box');
+            box.innerHTML = '';
+
+            options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = 'btn-3d bg-white hover:bg-rose-100 border-3 border-rose-400 rounded-2xl py-3 text-2xl sm:text-3xl font-black text-slate-800';
+                btn.textContent = opt;
+                btn.onclick = () => checkStrawberryCell(opt);
+                box.appendChild(btn);
+            });
+        }
+
+        function checkStrawberryCell(chosen) {
+            if (!s1SelectedCell) return;
+            const { r, c } = s1SelectedCell;
+            const target = STRAWBERRY_ROWS[r].cells[c];
+            const key = `${r}-${c}`;
+
+            if (chosen === target) {
+                playSound('success');
+                s1StrawberrySolved[key] = true;
+                addScore(10);
+                showFeedback(`${randomPraise()} ترکیب «${target}» در توت‌فرنگی ثبت شد! 🍓`, true);
+
+                // حرکت خودکار به خانه خالی بعدی
+                let next = null;
+                for (let ri = 0; ri < 5; ri++) {
+                    for (let ci = 0; ci < 3; ci++) {
+                        if (!s1StrawberrySolved[`${ri}-${ci}`]) {
+                            next = { r: ri, c: ci };
+                            break;
+                        }
+                    }
+                    if (next) break;
+                }
+                s1SelectedCell = next;
+                renderStrawberryGrid();
+                updateS1Progress();
+
+                if (next) {
+                    renderS1Choices();
+                } else {
+                    setTimeout(() => {
+                        showFeedback('آفرین! جدول توت‌فرنگی کامل شد! حالا نوبت بادکنک‌های مثال است 🎈', true);
+                        switchS1Tab('B');
+                    }, 1100);
+                }
+            } else {
+                playSound('error');
+                showFeedback(`دقت کن! ترکیب «${STRAWBERRY_ROWS[r].c}» با «${VOWEL_HEADERS[c]}» چه می‌شود؟ 💪`, false);
+            }
+        }
+
+        function selectBalloon(bKey) {
+            playSound('click');
+            s1ActiveBalloon = bKey;
+            renderBalloonsPanel();
+        }
+
+        function renderBalloonsPanel() {
+            const bData = BALLOONS_DATA[s1ActiveBalloon];
+            document.getElementById('balloon-question-text').textContent =
+                `برای بادکنک ${bData.colorName} «${bData.syllable}»، کدام کلمه مثال درست است؟`;
+
+            Object.keys(BALLOONS_DATA).forEach(k => {
+                const el = document.getElementById(`balloon-${k}`);
+                if (k === s1ActiveBalloon) {
+                    el.classList.add('ring-4', 'ring-amber-400', 'scale-105');
+                } else {
+                    el.classList.remove('ring-4', 'ring-amber-400', 'scale-105');
+                }
+                if (s1BalloonsSolved[k]) {
+                    document.getElementById(`balloon-word-${k}`).textContent = `✅ ${s1BalloonsSolved[k]}`;
+                }
+            });
+
+            const box = document.getElementById('balloon-options-box');
+            box.innerHTML = '';
+
+            shuffle(bData.options).forEach(word => {
+                const btn = document.createElement('button');
+                btn.className = 'btn-3d bg-white hover:bg-amber-100 border-3 border-amber-400 rounded-2xl px-6 py-3 text-2xl font-black text-slate-800';
+                btn.textContent = word;
+                btn.onclick = () => checkBalloonAnswer(word);
+                box.appendChild(btn);
+            });
+        }
+
+        function checkBalloonAnswer(word) {
+            const bData = BALLOONS_DATA[s1ActiveBalloon];
+            if (word === bData.correct) {
+                playSound('success');
+                if (!s1BalloonsSolved[s1ActiveBalloon]) {
+                    s1BalloonsSolved[s1ActiveBalloon] = word;
+                    addScore(15);
+                }
+                const balloonEl = document.getElementById(`balloon-${s1ActiveBalloon}`);
+                balloonEl.classList.remove('animate-fly');
+                void balloonEl.offsetWidth;
+                balloonEl.classList.add('animate-fly');
+
+                showFeedback(`${randomPraise()} «${bData.syllable}» مثل «${word}» 🎈`, true);
+                renderBalloonsPanel();
+                updateS1Progress();
+
+                const nextBalloon = Object.keys(BALLOONS_DATA).find(k => !s1BalloonsSolved[k]);
+                if (nextBalloon) {
+                    setTimeout(() => selectBalloon(nextBalloon), 900);
+                } else if (Object.keys(s1StrawberrySolved).length === 15) {
+                    completeStation();
+                }
+            } else {
+                playSound('error');
+                showFeedback(`کلمه «${word}» با «${bData.syllable}» شروع نمی‌شود! دوباره نگاه کن 👀`, false);
+            }
+        }
+
+        function updateS1Progress() {
+            const done = Object.keys(s1StrawberrySolved).length + Object.keys(s1BalloonsSolved).length;
+            setProgress((done / 19) * 100);
+        }
+
+        // ================= ایستگاه ۲: دایره‌های صداکشی کلمه‌ها (صفحه ۲ مشق) =================
+        function setupStation2() {
+            s2ActiveWordId = 'tab';
+            s2ProgressMap = {};
+            S2_WORDS.forEach(w => s2ProgressMap[w.id] = []);
+            renderStation2();
+        }
+
+        function renderStation2() {
+            const list = document.getElementById('s2-words-list');
+            list.innerHTML = '';
+
+            S2_WORDS.forEach(item => {
+                const filled = s2ProgressMap[item.id];
+                const isComplete = filled.length === item.sounds.length;
+                const isActive = item.id === s2ActiveWordId;
+
+                const card = document.createElement('div');
+                card.onclick = () => {
+                    if (!isComplete) {
+                        playSound('click');
+                        s2ActiveWordId = item.id;
+                        renderStation2();
+                    }
+                };
+                card.className = `flex items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl border-3 cursor-pointer transition ${
+                    isComplete
+                        ? 'bg-emerald-50 border-emerald-400'
+                        : isActive
+                            ? 'bg-white border-amber-400 ring-4 ring-amber-200 shadow-md'
+                            : 'bg-slate-50 border-slate-200 hover:bg-white'
+                }`;
+
+                // کلمه سمت راست + دایره‌های رنگی صداکشی سمت چپ (از راست به چپ)
+                let circlesHtml = '';
+                item.sounds.forEach((snd, idx) => {
+                    const val = filled[idx];
+                    circlesHtml += `
+                        <div class="w-11 h-11 sm:w-13 sm:h-13 rounded-full border-3 flex items-center justify-center fa-text text-xl sm:text-2xl font-black transition ${
+                            val ? `${item.filledBg} animate-pop` : item.ringColor
+                        }">
+                            ${val || ''}
+                        </div>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">${isComplete ? '✅' : (isActive ? '👈' : '⚪')}</span>
+                        <span class="fa-text text-2xl sm:text-3xl font-black text-slate-800">${item.word}</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        ${circlesHtml}
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+
+            const activeItem = S2_WORDS.find(w => w.id === s2ActiveWordId);
+            if (activeItem) {
+                document.getElementById('s2-active-prompt').textContent =
+                    `صداهای سازنده کلمه «${activeItem.word}» را به ترتیب از راست به چپ بزن:`;
+            }
+
+            const btnWrap = document.getElementById('s2-sound-buttons');
+            btnWrap.innerHTML = '';
+            S2_SOUND_BANK.forEach(snd => {
+                const btn = document.createElement('button');
+                btn.className = 'btn-3d bg-white hover:bg-amber-100 border-3 border-amber-400 rounded-2xl px-4 py-2.5 sm:px-5 sm:py-3 text-2xl sm:text-3xl font-black text-slate-800';
+                btn.textContent = snd;
+                btn.onclick = () => pickS2Sound(snd);
+                btnWrap.appendChild(btn);
+            });
+
+            const doneCount = S2_WORDS.filter(w => s2ProgressMap[w.id].length === w.sounds.length).length;
+            setProgress((doneCount / S2_WORDS.length) * 100);
+        }
+
+        function pickS2Sound(snd) {
+            const item = S2_WORDS.find(w => w.id === s2ActiveWordId);
+            if (!item) return;
+
+            const currentArr = s2ProgressMap[item.id];
+            const nextExpected = item.sounds[currentArr.length];
+
+            if (snd === nextExpected) {
+                currentArr.push(snd);
+                if (currentArr.length === item.sounds.length) {
+                    playSound('success');
+                    addScore(15);
+                    showFeedback(`${randomPraise()} کلمه «${item.word}» صداکشی شد: ${item.sounds.join(' - ')}`, true);
+
+                    const nextWord = S2_WORDS.find(w => s2ProgressMap[w.id].length < w.sounds.length);
+                    if (nextWord) {
+                        s2ActiveWordId = nextWord.id;
+                        renderStation2();
+                    } else {
+                        renderStation2();
+                        completeStation();
+                    }
+                } else {
+                    playSound('click');
+                    showFeedback(`آفرین! صدای «${snd}» درست است. صدای بعدی کدام است؟`, true);
+                    renderStation2();
+                }
+            } else {
+                playSound('error');
+                showFeedback(`دقت کن! صدای بعدی کلمه «${item.word}» چیست؟ 👀`, false);
+            }
+        }
+
+        // ================= ایستگاه ۳: رنگ‌آمیزی ترکیب‌ها در ۱۸ کلمه =================
+        function setupStation3() {
+            s3ActivePaletteId = 'ta2';
+            s3ColoredWords = {};
+            renderStation3();
+        }
+
+        function renderStation3() {
+            const paletteEl = document.getElementById('s3-palette');
+            paletteEl.innerHTML = '';
+
+            S3_PALETTE.forEach(p => {
+                const isSelected = p.id === s3ActivePaletteId;
+                const btn = document.createElement('button');
+                btn.className = `btn-3d px-5 py-2.5 rounded-2xl border-3 fa-text text-2xl sm:text-3xl font-black transition ${p.bgClass} ${
+                    isSelected ? 'ring-4 ring-slate-800 scale-110' : 'opacity-85 hover:opacity-100'
+                }`;
+                btn.textContent = p.label;
+                btn.onclick = () => {
+                    playSound('click');
+                    s3ActivePaletteId = p.id;
+                    renderStation3();
+                };
+                paletteEl.appendChild(btn);
+            });
+
+            const grid = document.getElementById('s3-words-grid');
+            grid.innerHTML = '';
+
+            S3_WORDS_18.forEach(item => {
+                const coloredId = s3ColoredWords[item.id];
+                const paletteObj = coloredId ? S3_PALETTE.find(p => p.id === coloredId) : null;
+
+                const card = document.createElement('button');
+                card.className = `btn-3d rounded-2xl border-3 py-3.5 px-2 fa-text text-2xl sm:text-3xl font-black transition flex items-center justify-center ${
+                    paletteObj
+                        ? 'bg-white border-emerald-400 shadow-sm'
+                        : 'bg-white hover:bg-slate-50 border-slate-300 text-slate-800'
+                }`;
+
+                if (paletteObj) {
+                    // برجسته‌سازی رنگیِ ترکیبِ داخل کلمه دقیقاً مانند هایلایت دفتر مشق
+                    const highlightedHtml = item.parts.map(part => {
+                        if (part === paletteObj.label) {
+                            return `<span class="px-1.5 py-0.5 rounded-lg ${paletteObj.badgeClass}">${part}</span>`;
+                        }
+                        return `<span>${part}</span>`;
+                    }).join('');
+                    card.innerHTML = highlightedHtml;
+                } else {
+                    card.textContent = item.word;
+                }
+
+                card.onclick = () => colorizeS3Word(item);
+                grid.appendChild(card);
+            });
+
+            const doneCount = Object.keys(s3ColoredWords).length;
+            setProgress((doneCount / S3_WORDS_18.length) * 100);
+        }
+
+        function colorizeS3Word(item) {
+            if (s3ColoredWords[item.id]) return;
+
+            const activePalette = S3_PALETTE.find(p => p.id === s3ActivePaletteId);
+            if (item.target === s3ActivePaletteId) {
+                playSound('success');
+                s3ColoredWords[item.id] = s3ActivePaletteId;
+                addScore(10);
+                showFeedback(`${randomPraise()} ترکیب «${activePalette.label}» در کلمه «${item.word}» رنگ شد! 🎨`, true);
+                renderStation3();
+
+                if (Object.keys(s3ColoredWords).length === S3_WORDS_18.length) {
+                    completeStation();
+                }
+            } else {
+                playSound('error');
+                showFeedback(`کلمه «${item.word}» ترکیب «${activePalette.label}» را ندارد! رنگ مناسب را از پالت بالا بردار 💪`, false);
+            }
+        }
+
+        // ================= ایستگاه ۴: نقاشی‌ها را بشناس و بنویس! =================
+        function setupStation4() {
+            s4ActiveDrawingId = 'toot';
+            s4TypedMap = {};
+            s4SolvedMap = {};
+            S4_DRAWINGS.forEach(d => s4TypedMap[d.id] = []);
+            renderStation4();
+        }
+
+        function renderStation4() {
+            const grid = document.getElementById('s4-drawings-grid');
+            grid.innerHTML = '';
+
+            S4_DRAWINGS.forEach((item, idx) => {
+                const isSolved = !!s4SolvedMap[item.id];
+                const isActive = item.id === s4ActiveDrawingId;
+                const typed = s4TypedMap[item.id];
+
+                const card = document.createElement('div');
+                card.onclick = () => {
+                    if (!isSolved) {
+                        playSound('click');
+                        s4ActiveDrawingId = item.id;
+                        renderStation4();
+                    }
+                };
+                card.className = `rounded-3xl border-3 p-4 text-center cursor-pointer transition ${
+                    isSolved
+                        ? 'bg-emerald-50 border-emerald-400'
+                        : isActive
+                            ? 'bg-white border-sky-500 ring-4 ring-sky-200 shadow-md'
+                            : 'bg-slate-50 border-slate-200 hover:bg-white'
+                }`;
+
+                card.innerHTML = `
+                    <div class="bg-white rounded-2xl p-2 mb-3 border border-slate-200 shadow-inner">
+                        ${item.svg}
+                    </div>
+                    <div class="border-b-4 ${isSolved ? 'border-emerald-500' : 'border-slate-400'} pb-1 min-h-[3rem] flex items-center justify-center">
+                        <span class="fa-text text-3xl font-black ${isSolved ? 'text-emerald-700' : 'text-sky-800'}">
+                            ${isSolved ? `✅ ${item.answer}` : (typed.length ? typed.join('') : '................')}
+                        </span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            const activeIdx = S4_DRAWINGS.findIndex(d => d.id === s4ActiveDrawingId);
+            document.getElementById('s4-active-label').textContent =
+                `در حال نوشتن نام نقاشی شماره ${faNum(activeIdx + 1)}:`;
+
+            const kb = document.getElementById('s4-letter-buttons');
+            kb.innerHTML = '';
+            S4_KEYBOARD.forEach(tile => {
+                const btn = document.createElement('button');
+                btn.className = 'btn-3d bg-white hover:bg-sky-100 border-3 border-sky-400 rounded-2xl px-4 py-2.5 text-2xl font-black text-slate-800';
+                btn.textContent = tile;
+                btn.onclick = () => pickS4Tile(tile);
+                kb.appendChild(btn);
+            });
+
+            const doneCount = Object.keys(s4SolvedMap).length;
+            setProgress((doneCount / S4_DRAWINGS.length) * 100);
+        }
+
+        function pickS4Tile(tile) {
+            const item = S4_DRAWINGS.find(d => d.id === s4ActiveDrawingId);
+            if (!item || s4SolvedMap[item.id]) return;
+
+            const arr = s4TypedMap[item.id];
+            const expectedTile = item.tiles[arr.length];
+
+            if (tile === expectedTile) {
+                arr.push(tile);
+                if (arr.length === item.tiles.length) {
+                    playSound('success');
+                    s4SolvedMap[item.id] = true;
+                    addScore(15);
+                    showFeedback(`${randomPraise()} نام نقاشی «${item.answer}» درست نوشته شد! ✍️`, true);
+
+                    const nextDrawing = S4_DRAWINGS.find(d => !s4SolvedMap[d.id]);
+                    if (nextDrawing) {
+                        s4ActiveDrawingId = nextDrawing.id;
+                        renderStation4();
+                    } else {
+                        renderStation4();
+                        completeStation();
+                    }
+                } else {
+                    playSound('click');
+                    renderStation4();
+                }
+            } else {
+                playSound('error');
+                showFeedback(`بخش بعدی نام این تصویر را با دقت بیشتری انتخاب کن! 👀`, false);
+            }
+        }
+
+        function clearS4Current() {
+            playSound('click');
+            s4TypedMap[s4ActiveDrawingId] = [];
+            renderStation4();
+        }
+
+        // ================= ایستگاه ۵: نقطه‌گذاری با مداد جادویی =================
+        function setupStation5() {
+            s5SolvedSet = new Set();
+            renderStation5();
+        }
+
+        function renderStation5() {
+            renderS5Row('s5-row-1', S5_ROW1);
+            renderS5Row('s5-row-2', S5_ROW2);
+
+            const total = S5_ROW1.length + S5_ROW2.length;
+            setProgress((s5SolvedSet.size / total) * 100);
+        }
+
+        function renderS5Row(containerId, items) {
+            const wrap = document.getElementById(containerId);
+            wrap.innerHTML = '';
+
+            items.forEach(item => {
+                const isDone = s5SolvedSet.has(item.id);
+                const card = document.createElement('div');
+                card.className = `rounded-2xl border-3 p-3.5 text-center flex flex-col justify-between transition ${
+                    isDone
+                        ? 'bg-emerald-100 border-emerald-500 animate-pop'
+                        : 'bg-white border-slate-300 shadow-sm'
+                }`;
+
+                card.innerHTML = `
+                    <div>
+                        <span class="block text-[11px] font-bold text-slate-400 mb-1">
+                            ${item.needsDot ? 'کلمه بی‌نقطه:' : 'کلمه کامل:'}
+                        </span>
+                        <div class="fa-text text-3xl sm:text-4xl font-black my-2 ${isDone ? 'text-emerald-800' : 'text-slate-800'}">
+                            ${isDone ? item.fixed : item.broken}
+                        </div>
+                    </div>
+                    ${isDone
+                        ? `<span class="text-xs font-black text-emerald-700 py-1.5">✅ ${item.fixed}</span>`
+                        : `<button onclick="fixDotsWithPencil('${item.id}')" class="btn-3d mt-2 bg-amber-400 hover:bg-amber-500 text-amber-950 font-black py-2 px-2 rounded-xl text-xs sm:text-sm">
+                            ${item.needsDot ? '✏️ گذاشتن نقطه' : '📖 خواندم ✅'}
+                           </button>`
+                    }
+                `;
+                wrap.appendChild(card);
+            });
+        }
+
+        function fixDotsWithPencil(id) {
+            if (s5SolvedSet.has(id)) return;
+            const allItems = [...S5_ROW1, ...S5_ROW2];
+            const item = allItems.find(i => i.id === id);
+            if (!item) return;
+
+            playSound('success');
+            s5SolvedSet.add(id);
+            addScore(10);
+            showFeedback(`${randomPraise()} کلمه «${item.fixed}» (${item.hint}) کامل شد! ✏️`, true);
+            renderStation5();
+
+            if (s5SolvedSet.size === allItems.length) {
+                completeStation();
+            }
+        }
+
+        // ================= صفحه پایانی: کارنامه قهرمان نشانه «تـ ت» =================
+        function showVictoryReport() {
+            playSound('win');
+            document.getElementById('screen-play').classList.add('hidden');
+            document.getElementById('progress-wrap').classList.add('hidden');
+            document.getElementById('screen-victory').classList.remove('hidden');
+
+            const inputName = document.getElementById('student-name').value.trim();
+            const displayName = inputName ? `${inputName} عزیز` : 'پسر قهرمان کلاس اول';
+            document.getElementById('victory-student-name').textContent = displayName;
+            document.getElementById('victory-score').textContent = `${faNum(score)} امتیاز`;
+
+            launchCelebrationConfetti();
+        }
+
+        function launchCelebrationConfetti() {
+            const colors = ['#f43f5e', '#10b981', '#0ea5e9', '#f59e0b', '#8b5cf6'];
+            for (let i = 0; i < 65; i++) {
+                const el = document.createElement('div');
+                el.className = 'confetti rounded-sm';
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                el.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                el.style.animationDelay = (Math.random() * 0.7) + 's';
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 4500);
+            }
+        }
+    </script>
+</body>
+</html>
